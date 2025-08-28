@@ -1,0 +1,6 @@
+**/.DS_Store
+/Results/*
+**/__pycache__
+/log.txt/**
+/data/synthetic_labels
+.vscode/*
