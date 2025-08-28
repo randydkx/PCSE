@@ -1,4 +1,4 @@
-# This is the official repository for the paper "Estimating Per-Class Statistics for Label Noise Learning".
+# This is the official repository for the paper "Estimating Per-Class Statistics for Label Noise Learning, IEEE T-PAMI 2024".
 This repository contains the minimul runnable code to reproduce the results in the paper. If you have any questions or issues, please feel free to contact Wenshui Luo (randylo@njust.edu.cn).
 
 # TL;DR
